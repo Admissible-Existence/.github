@@ -1,0 +1,33 @@
+{
+  "authority_effect": "NONE",
+  "boundary_evidence": {
+    "communication_id": "main-merge-transfer:Admissible-Existence/.github@824d2aeae6f4e2530f7230e4b956b665dbb520fe",
+    "disposition": "ALLOW",
+    "merge_commit": "824d2aeae6f4e2530f7230e4b956b665dbb520fe",
+    "operation": "ORGANIZATION_MAIN_MERGE_TRANSFER",
+    "profile_id": "main-merge-transfer",
+    "repository": "Admissible-Existence/.github"
+  },
+  "hb_reference": {
+    "authority_effect": "NONE",
+    "derived_from_clock": false,
+    "epoch": 469411750,
+    "frequency_hz": 100,
+    "generation": 469411750,
+    "heartbeat_id": "HB:469411750",
+    "phase_offset_ns": 0,
+    "progression_dependency": "OSCILLATOR_ONLY"
+  },
+  "observed_at": "HB:469411750",
+  "org_transition_class": "REPO_STATE_PROPAGATION",
+  "organization": "Admissible-Existence",
+  "predecessor_org_state_sha256": "sha256:b76470d8bd7ccb4ac267e4fa981892bbd89b9181472df52a073178ab8b46c278",
+  "previous_receipt_sha256": "sha256:5d8f16205a421906ed6b95bf84b33d1f709f35eed4df08cd68286da38d90d824",
+  "receipt_sha256": "sha256:8078b8f62310e9d59d0be5630eee475407e18a06ecae6793b7e11840395272e0",
+  "repo_receipt_sha256": "sha256:2438f610673469677fdb677206919b1c9b32a8a3f2c5cb57be18f1f53c37b4a5",
+  "repo_transition_id": "ORGANIZATION_MAIN_MERGE_TRANSFER:824d2aeae6f4e2530f7230e4b956b665dbb520fe",
+  "schema": "stegverse.organization-transition-receipt/v1",
+  "source_repository": "Admissible-Existence/.github",
+  "source_transition_sha256": "sha256:2438f610673469677fdb677206919b1c9b32a8a3f2c5cb57be18f1f53c37b4a5",
+  "successor_org_state_sha256": "sha256:ba01759a278ffc0ee5b0f85f4ed7060ee551959bb4d160a9ae1a1047efee8dc3"
+}
